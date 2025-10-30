@@ -1,0 +1,24 @@
+# Extension package files
+*.crx
+*.pem
+*.zip
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules (if you add build tools later)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+npm-debug.log*

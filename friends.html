@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Friends</title>
+  <link rel="stylesheet" href="friends.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Manage Friends</h1>
+    
+    <div class="add-friend-section">
+      <h2>Add Friend</h2>
+      <div class="input-group">
+        <input type="text" id="friend-name-input" placeholder="Enter friend's username" />
+        <button id="add-friend-btn" class="primary-btn">Add</button>
+      </div>
+      <p class="hint">Friend names are case-sensitive</p>
+    </div>
+    
+    <div class="friends-list-section">
+      <h2>Your Friends</h2>
+      <div id="friends-list"></div>
+      <p id="no-friends" class="no-friends" style="display: none;">No friends added yet</p>
+    </div>
+    
+    <div class="actions">
+      <button id="back-btn" class="secondary-btn">Back to Lobby Analyzer</button>
+    </div>
+  </div>
+  
+  <script src="friends.js"></script>
+</body>
+</html>

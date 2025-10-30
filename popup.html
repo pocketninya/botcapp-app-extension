@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Clocktower Lobby Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Clocktower Lobby Viewer</h1>
+      <button id="manage-friends-btn" class="header-btn" title="Manage Friends">👥</button>
+    </div>
+    
+    <div id="error-message" class="error" style="display: none;"></div>
+    
+    <div id="loading" class="loading">
+      <p>Loading lobby data...</p>
+    </div>
+    
+    <div id="content" style="display: none;">
+      <div class="stats-section">
+        <h2>Server Statistics</h2>
+        <div class="stat-item">
+          <span class="label">Total Users:</span>
+          <span id="total-users" class="value">-</span>
+        </div>
+        <div class="stat-item">
+          <span class="label">Public Games:</span>
+          <span id="total-games" class="value">-</span>
+        </div>
+      </div>
+      
+      <div class="filter-section">
+        <label for="language-filter">Filter by Language:</label>
+        <select id="language-filter">
+          <option value="all">All Languages</option>
+        </select>
+      </div>
+      
+      <div class="lobbies-section">
+        <div class="lobbies-header">
+          <h2>Active Lobbies</h2>
+          <span id="lobby-count" class="lobby-count"></span>
+        </div>
+        <div id="lobbies-list"></div>
+      </div>
+      
+      <button id="refresh-btn" class="refresh-btn">Refresh</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
